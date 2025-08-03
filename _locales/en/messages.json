@@ -1,0 +1,12 @@
+{
+    "extensionDescription": {
+      "message": "Allows you to select text that cannot be selected"
+    },
+    "enableUserSelect": {
+      "message": "Enable text selection"
+    },
+    "disableUserSelect": {
+      "message": "Disable text selection"
+    }
+  }
+  

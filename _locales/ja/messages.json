@@ -1,0 +1,12 @@
+{
+    "extensionDescription": {
+      "message": "選択できないテキストを選択可能にします"
+    },
+    "enableUserSelect": {
+      "message": "テキスト選択を有効にする"
+    },
+    "disableUserSelect": {
+      "message": "テキスト選択を無効にする"
+    }
+  }
+  

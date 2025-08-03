@@ -1,0 +1,15 @@
+{
+  "name": "user-select-all-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension that makes unselectable text selectable",
+  "scripts": {
+    "build": "rm -f user-select-all-extension.zip && zip -r user-select-all-extension.zip . -x '*.git*' -x 'node_modules/*' -x '.DS_Store' -x '.claude/*' -x '*/.DS_Store'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "user-select",
+    "text-selection"
+  ],
+  "devDependencies": {},
+  "private": true
+}
